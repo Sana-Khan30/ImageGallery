@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pinterest Gallery Clone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Pinterest-Style Gallery</h1>
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="nature">Nature</button>
+      <button class="filter-btn" data-filter="city">City</button>
+      <button class="filter-btn" data-filter="animals">Animals</button>
+    </div>
+  </header>
+
+  <section class="masonry">
+    <!-- Nature -->
+    <div class="masonry-brick" data-category="nature">
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80" alt="Nature 1">
+    </div>
+    <div class="masonry-brick" data-category="nature">
+      <img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bmF0dXJlfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600" alt="Nature 2">
+    </div>
+    <div class="masonry-brick" data-category="nature">
+      <img src="https://plus.unsplash.com/premium_photo-1711434824963-ca894373272e?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fG5hdHVyZXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600" alt="Nature 3">
+    </div>
+    <div class="masonry-brick" data-category="nature">
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80" alt="Nature 1">
+    </div>
+    <div class="masonry-brick" data-category="nature">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="Nature 2">
+    </div>
+
+    <!-- City -->
+    <div class="masonry-brick" data-category="city">
+      <img src="https://images.unsplash.com/photo-1534280034789-425206c070b4?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fGNpdHklMjBhdCUyMG5pZ2h0fGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600" alt="City 1">
+    </div>
+    <div class="masonry-brick" data-category="city">
+      <img src="https://media.istockphoto.com/id/2180341019/photo/smart-city-digital-transformation-development-concept.webp?a=1&b=1&s=612x612&w=0&k=20&c=R2kt3KFaxwN_g5mARDUDNZd-RgXytdDVK1FU2GIjIsM=" alt="City 2">
+    </div>
+    <div class="masonry-brick" data-category="city">
+      <img src="https://images.unsplash.com/photo-1495430288918-03be19c7c485?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGNpdHklMjBhdCUyMG5pZ2h0fGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600" alt="City 3">
+    </div>
+    <div class="masonry-brick" data-category="city">
+      <img src="https://images.unsplash.com/photo-1531581147762-5961e6e2e6b1?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8Y2l0eSUyMGF0JTIwbmlnaHR8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600">
+    </div>
+    <div class="masonry-brick" data-category="city">
+      <img src="https://images.unsplash.com/photo-1541336032412-2048a678540d?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGNpdHl8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600" alt="City 4">
+    </div>
+    <div class="masonry-brick" data-category="city">
+      <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y2l0eXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600" alt="City 5">
+    </div>
+
+    <!-- Animals -->
+    <div class="masonry-brick" data-category="animals">
+      <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=800&q=80" alt="Animal 1">
+    </div>
+    <div class="masonry-brick" data-category="animals">
+      <img src="https://images.unsplash.com/photo-1760694121380-0dc12e8ac00f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=764" alt="Animal 2">
+    </div>
+    <div class="masonry-brick" data-category="animals">
+      <img src="https://images.unsplash.com/photo-1474511320723-9a56873867b5?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YW5pbWFsc3xlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600" alt="Animal 3">
+    </div>
+    <div class="masonry-brick" data-category="animals">
+      <img src="https://images.unsplash.com/photo-1497206365907-f5e630693df0?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8YW5pbWFsc3xlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600" alt="Animal 4">
+    </div>
+    <div class="masonry-brick" data-category="animals">
+      <img src="https://images.unsplash.com/photo-1555169062-013468b47731?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fGFuaW1hbHN8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600" alt="Animal 5">
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-img" src="" alt="">
+    <div class="nav-btn prev">&#10094;</div>
+    <div class="nav-btn next">&#10095;</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
